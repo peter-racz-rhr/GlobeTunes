@@ -5,5 +5,5 @@ Sites and apps built with Claude. The Claude skills, plugins and design library 
 
 | Project | What it is | Live |
 |---|---|---|
-| [`globe-tunes`](globe-tunes) | Spin a 3D globe, tap a country, hear its charts and live radio. Charts refresh daily via GitHub Actions. | https://peter-racz-rhr.github.io/globe-tunes/ |
+| [`globe-tunes`](globe-tunes) | Spin a 3D globe, tap a country, hear its charts and live radio. Charts refresh daily via GitHub Actions. | https://peter-racz-rhr.github.io/GlobeTunes/ |
 | [`kelp-and-compass`](kelp-and-compass) | Demo sea-kayaking trip site built from ~60 Modern Web Guidance guides. | Published as a claude.ai Artifact |

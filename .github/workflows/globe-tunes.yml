@@ -1,7 +1,7 @@
 name: Globe Tunes — refresh charts & publish
 
 # Publishes globe-tunes/ to the gh-pages branch, which GitHub Pages serves at
-# https://peter-racz-rhr.github.io/globe-tunes/
+# https://peter-racz-rhr.github.io/GlobeTunes/
 # Pushes to main publish the committed chart snapshot right away;
 # the daily scheduled run downloads fresh charts first.
 
