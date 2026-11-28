@@ -22,7 +22,7 @@ Spin a 3D satellite globe, tap a country, and hear what it's playing right now.
 ## Spotify setup (2 minutes)
 
 1. Go to https://developer.spotify.com/dashboard → **Create app**.
-2. Redirect URIs: `https://peter-racz-rhr.github.io/Cskill/` (add `http://localhost:8000/` too for local testing).
+2. Redirect URIs: `https://peter-racz-rhr.github.io/globe-tunes/` (add `http://localhost:8000/` too for local testing).
 3. Tick **Web API** and **Web Playback SDK**, then save.
 4. Copy the **Client ID** into `config.js` (`spotifyClientId`), commit, and the site picks it up on the next publish.
 5. New Spotify apps start in development mode: under **User Management**, add the Spotify accounts that may log in (yours, an investor's).
@@ -31,7 +31,7 @@ Full in-page playback needs Spotify Premium and a desktop browser (Spotify's pla
 
 ## Live
 
-https://peter-racz-rhr.github.io/Cskill/
+https://peter-racz-rhr.github.io/globe-tunes/
 
 ## Run locally
 
